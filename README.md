@@ -14,5 +14,5 @@ The form opens a draft addressed to support@titlerally.online. Visitors review a
 - Verify the support mailbox and mail delivery from desktop and mobile devices.
 - Approve the listed services, package scopes, terms and privacy notice, and confirm ownership, revision and confidentiality clauses in the client agreement.
 - Approve portrait treatments and team names. Five profiles use the supplied role labels. Add their names when available.
-- Eighteen original portfolio studies demonstrate creative direction. Replace or supplement them with authorized book listings, client credits and documented results. Testimonials, star ratings and sales metrics require verified source material.
+- The main portfolio follows 19 reference Amazon links in their original order, with cover art matched by ASIN. These listings carry no agency project credits. The separate studio studies page holds 18 original design concepts. Replace or supplement them with authorized book listings, client credits and documented results. Testimonials, star ratings and sales metrics require verified source material.
 - Provide a booking URL, CRM integration, social accounts and any relevant consent preferences if these should be enabled.
