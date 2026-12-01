@@ -13,6 +13,6 @@ The form opens a draft addressed to support@titlerally.online. Visitors review a
 - Confirm titlerally.online as the canonical domain, update metadata/sitemap/robots if needed and connect DNS.
 - Verify the support mailbox and mail delivery from desktop and mobile devices.
 - Approve the listed services, package scopes, terms and privacy notice, and confirm ownership, revision and confidentiality clauses in the client agreement.
-- Approve portrait treatments and team names. Additional roles and five additional team profiles can be published once authorized names and portraits are available.
+- Approve portrait treatments and team names. Five profiles use the supplied role labels. Add their names when available.
 - Three original portfolio studies demonstrate creative direction. Replace or supplement them with authorized book listings, client credits and documented results. Testimonials, star ratings and sales metrics require verified source material.
 - Provide a booking URL, CRM integration, social accounts and any relevant consent preferences if these should be enabled.
