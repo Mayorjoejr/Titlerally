@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://titlerally.online/sitemap.xml

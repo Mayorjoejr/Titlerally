@@ -1,0 +1,49 @@
+.catalogue{--cat-ink:#102e27;--cat-paper:#f7f3e9;--cat-line:#cec9b9;--cat-accent:#896331;color:var(--cat-ink)}
+.cat-heading{background:var(--cat-paper);padding:clamp(4rem,10vw,8rem) 0 clamp(3rem,7vw,5.5rem);border-bottom:1px solid var(--cat-line)}
+.catalogue h1{font:400 clamp(3.1rem,7.2vw,7rem)/.98 Georgia,serif;letter-spacing:-.055em;max-width:16ch;margin:.25em 0}
+.catalogue h2,.catalogue h3{font-family:Georgia,serif;font-weight:400}
+.catalogue h2{font-size:clamp(2rem,4.1vw,3.7rem);line-height:1.05;letter-spacing:-.045em;margin:.3em 0 .6em}
+.catalogue h3{font-size:clamp(1.45rem,2.6vw,2.15rem);line-height:1.13;letter-spacing:-.033em;margin:0}
+.cat-intro,.cat-prose{max-width:64ch;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.65}
+.cat-section{padding-top:clamp(3rem,6vw,6rem);padding-bottom:1rem}
+.cat-tiles,.cat-outcomes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.4rem}
+.cat-outcomes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cat-tiles article,.cat-outcomes article{border-top:1px solid var(--cat-line);padding:1.4rem 0}
+.cat-tiles p,.cat-outcomes p,.cat-policy p,.cat-faq p,.cat-book p,.cat-cta p{line-height:1.65}
+.cat-outcomes small{display:block;max-width:55ch;color:#536158;font-size:.94rem;line-height:1.55}
+.cat-list,.cat-stages{margin:0;padding:0;max-width:52rem;list-style:none;counter-reset:cat-step}
+.cat-list li,.cat-stages li{border-top:1px solid var(--cat-line);padding:1rem 0;display:flex;gap:1rem;align-items:baseline}
+.cat-list li::before{content:'◆';font-size:.65rem;color:var(--cat-accent)}
+.cat-stages li::before{counter-increment:cat-step;content:counter(cat-step,decimal-leading-zero);font-family:Georgia,serif;color:var(--cat-accent)}
+.cat-related{padding:2rem 0}
+.cat-link,.cat-book .cat-link{color:var(--cat-ink);font-weight:650;display:inline-block;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
+.cat-cta{padding:clamp(1.5rem,4vw,3.5rem);margin-top:clamp(3rem,7vw,6rem);margin-bottom:clamp(3rem,7vw,6rem);display:flex;justify-content:space-between;align-items:center;gap:2rem;background:#e7e8da}
+.cat-cta h2{font-size:clamp(2rem,3.6vw,3.6rem);margin:0;max-width:19ch}
+.cat-cta p{margin-bottom:0;max-width:60ch}
+.cat-cta .btn{flex:none}
+.cat-service-list{border-bottom:1px solid var(--cat-line)}
+.cat-service{display:flex;align-items:center;justify-content:space-between;gap:1rem;text-decoration:none;color:inherit;border-top:1px solid var(--cat-line);padding:1.3rem .3rem}
+.cat-service p{margin:.5rem 0 0}
+.cat-service>span{flex:none;font-size:.88rem;text-decoration:underline;text-underline-offset:.3em}
+.cat-service:hover{background:#e9eadf}
+.cat-filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.cat-filters button{border:1px solid #aab6ab;background:transparent;border-radius:30px;padding:.55rem 1rem;cursor:pointer;color:inherit;font:inherit;font-size:.9rem}
+.cat-filters [aria-pressed=true]{background:var(--cat-ink);color:white;border-color:var(--cat-ink)}
+.cat-count{font-size:.92rem;color:#536158}
+.cat-books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.4vw,2rem)}
+.cat-book[hidden],.catalogue [data-empty][hidden]{display:none}
+.cat-book a{display:block;text-decoration:none;color:inherit}
+.cat-book img,.cat-feature img{width:100%;height:auto;display:block;object-fit:cover;aspect-ratio:4/5}
+.cat-book a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
+.cat-book> a >div{padding:1rem 0}
+.cat-book .eyebrow{margin:0 0 .45rem}
+.cat-feature{display:grid;grid-template-columns:1fr minmax(220px,.75fr);align-items:center;gap:5%;padding-top:clamp(3rem,6vw,5rem)}
+.cat-feature img{max-height:39rem;object-fit:contain}
+.cat-faq{max-width:56rem;border-bottom:1px solid var(--cat-line)}
+.cat-faq details{border-top:1px solid var(--cat-line);padding:0}
+.cat-faq summary{padding:1.2rem 0;cursor:pointer;font-size:clamp(1rem,1.6vw,1.22rem);font-weight:600;line-height:1.45}
+.cat-faq p{max-width:70ch;margin:.1rem 0 1.4rem}
+.cat-policy{padding-top:2rem;padding-bottom:clamp(3rem,7vw,6rem)}
+.cat-policy section{max-width:68ch;margin-top:2rem}
+.cat-policy h2{font-size:clamp(1.6rem,3vw,2.5rem)}
+@media(max-width:700px){.cat-books,.cat-feature,.cat-outcomes{grid-template-columns:1fr}.cat-book img{aspect-ratio:5/4}.cat-cta{display:block}.cat-cta .btn{margin-top:1rem}.cat-feature{gap:2rem}.cat-service{display:block}.cat-service>span{display:inline-block;margin-top:.6rem}.cat-related{padding-inline:0}}
